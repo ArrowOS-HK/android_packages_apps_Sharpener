@@ -56,6 +56,7 @@ public class BatterySettings extends SettingsPreferenceFragment
     private static final int BATTERY_STYLE_TEXT = 4;
     private static final int BATTERY_STYLE_HIDDEN = 5;
     private static final int BATTERY_STYLE_IOS16 = 18;
+    private static final int BATTERY_STYLE_ONEUI7 = 21;
 
     private static final int BATTERY_PERCENT_HIDDEN = 0;
     private static final int BATTERY_PERCENT_INSIDE = 1;
@@ -94,9 +95,9 @@ public class BatterySettings extends SettingsPreferenceFragment
     }
 
     private void handleBatteryPercent(int batterystyle, int batterypercent) {
-        if (batterystyle < BATTERY_STYLE_TEXT) {
+        if (batterystyle < BATTERY_STYLE_TEXT || batterystyle == BATTERY_STYLE_ONEUI7) {
             mBatteryPercent.setEntries(R.array.status_bar_battery_percent_entries);
-            mBatteryPercent.setEntryValues(R.array.status_bar_battery_percent_values);;
+            mBatteryPercent.setEntryValues(R.array.status_bar_battery_percent_values);
         }
         else {
             mBatteryPercent.setEntries(R.array.status_bar_battery_percent_no_text_inside_entries);

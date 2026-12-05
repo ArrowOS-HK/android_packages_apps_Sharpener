@@ -140,10 +140,10 @@ public class IconPacks extends SettingsPreferenceFragment {
         public void onBindViewHolder(CustomViewHolder holder, final int position) {
             String iconPkg = mPkgs.get(position);
 
-            holder.image1.setBackgroundDrawable(getDrawable(holder.image1.getContext(), iconPkg, "ic_wifi_signal_4"));
-            holder.image2.setBackgroundDrawable(getDrawable(holder.image2.getContext(), iconPkg, "ic_signal_cellular_4_4_bar"));
-            holder.image3.setBackgroundDrawable(getDrawable(holder.image3.getContext(), iconPkg, "ic_qs_airplane"));
-            holder.image4.setBackgroundDrawable(getDrawable(holder.image4.getContext(), iconPkg, "ic_qs_flashlight"));
+            setPreviewIcon(holder.image1, iconPkg, "ic_qs_bluetooth");
+            setPreviewIcon(holder.image2, iconPkg, "ic_qs_dnd");
+            setPreviewIcon(holder.image3, iconPkg, "ic_qs_airplane");
+            setPreviewIcon(holder.image4, iconPkg, "ic_qs_flashlight");
 
             String currentPackageName = mThemeUtils.getOverlayInfos(mCategory).stream()
                 .filter(info -> info.isEnabled())
@@ -205,6 +205,11 @@ public class IconPacks extends SettingsPreferenceFragment {
         }
     }
 
+    private void setPreviewIcon(ImageView view, String pkg, String drawableName) {
+        view.setBackground(null);
+        view.setImageDrawable(getDrawable(view.getContext(), pkg, drawableName));
+    }
+
     public Drawable getDrawable(Context context, String pkg, String drawableName) {
         try {
             PackageManager pm = context.getPackageManager();
@@ -235,9 +240,15 @@ public class IconPacks extends SettingsPreferenceFragment {
     }
 
     public void enableOverlays(int position) {
-        mThemeUtils.setOverlayEnabled(mCategory, mPkgs.get(position));
-        String pattern = "android".equals(mPkgs.get(position)) ? ""
-                : mPkgs.get(position).split("\\.")[4];
+        String pkg = mPkgs.get(position);
+        mThemeUtils.setOverlayEnabled(mCategory, pkg);
+        String pattern = "";
+        if (!"android".equals(pkg)) {
+            String[] parts = pkg.split("\\.");
+            if (parts.length > 4) {
+                pattern = parts[4];
+            }
+        }
         for (Map.Entry<String, String> entry : overlayMap.entrySet()) {
             enableOverlay(entry.getValue(), entry.getKey(), pattern);
         }
@@ -248,10 +259,13 @@ public class IconPacks extends SettingsPreferenceFragment {
             mThemeUtils.setOverlayEnabled(category, "android");
             return;
         }
-        for (String pkg: mThemeUtils.getOverlayPackagesForCategory(category, target)) {
+        for (String pkg : mThemeUtils.getOverlayPackagesForCategory(category, target)) {
             if (pkg.contains(pattern)) {
                 mThemeUtils.setOverlayEnabled(category, pkg);
+                return;
             }
         }
+        // Selected icon pack may only theme framework/SystemUI; reset extra targets to default.
+        mThemeUtils.setOverlayEnabled(category, "android");
     }
 }

@@ -140,6 +140,10 @@
     <!-- [CHAR_LIMIT=NONE] Developer Settings: Title of the setting which enables overlays to customize the system wide icon pack. -->
     <string name="theme_customization_icon_pack_title">Paket Ikon</string>
     <string name="theme_customization_icon_pack_summary">Atur gaya paket ikon khusus</string>
+    <string name="theme_customization_signal_icon_title">Gaya ikon sinyal</string>
+    <string name="theme_customization_signal_icon_summary">Atur gaya ikon sinyal seluler khusus</string>
+    <string name="theme_customization_wifi_icon_title">Gaya ikon Wi-Fi</string>
+    <string name="theme_customization_wifi_icon_summary">Atur gaya ikon Wi-Fi khusus</string>
 
     <!-- Island Notification -->
     <string name="island_notification_title">Notifikasi Island</string>
@@ -180,5 +184,168 @@
     <!-- Lockscreen clock & date center -->
     <string name="lockscreen_center_clock_date_title">Jam &amp; tanggal di tengah</string>
     <string name="lockscreen_center_clock_date_summary">Posisikan jam dan tanggal lockscreen di tengah</string>
+
+    <!-- Categories: Spoofing -->
+    <string name="sharpener_spoofing_title">Spoofing</string>
+    <string name="sharpener_spoofing_summary">Menyamarkan perangkat untuk membuka fitur aplikasi</string>
+
+    <!-- Battery customizations -->
+    <string name="status_bar_battery_category_title">Kustomisasi baterai</string>
+    <string name="status_bar_battery_style_title">Gaya baterai</string>
+    <string name="status_bar_battery_style_summary">Kustomisasi ikon baterai</string>
+    <string name="status_bar_battery_style_icon_portrait">Ikon potret</string>
+    <string name="status_bar_battery_style_icon_rlandscape">Ikon lanskap (Kanan)</string>
+    <string name="status_bar_battery_style_icon_landscape">Ikon lanskap (Kiri)</string>
+    <string name="status_bar_battery_style_circle">Lingkaran</string>
+    <string name="status_bar_battery_style_dotted_circle">Lingkaran bertitik</string>
+    <string name="status_bar_battery_style_filled_circle">Lingkaran penuh</string>
+    <string name="status_bar_battery_style_text">Teks</string>
+    <string name="status_bar_battery_style_hidden">Tersembunyi</string>
+    <string name="status_bar_battery_style_icon_landscape_buddy">Kapsul Lanskap</string>
+    <string name="status_bar_battery_style_icon_landscape_line">Lorn Lanskap</string>
+    <string name="status_bar_battery_style_icon_landscape_musku">iOS Potret</string>
+    <string name="status_bar_battery_style_icon_landscape_pill">Mx Potret</string>
+    <string name="status_bar_battery_style_icon_landscape_signal">Airoo Lanskap</string>
+    <string name="status_bar_battery_style_icon_rlandscape_style_a">Lanskap R Gaya A</string>
+    <string name="status_bar_battery_style_icon_landscape_style_a">Lanskap L Gaya A</string>
+    <string name="status_bar_battery_style_icon_rlandscape_style_b">Lanskap R Gaya B</string>
+    <string name="status_bar_battery_style_icon_landscape_style_b">Lanskap L Gaya B</string>
+    <string name="status_bar_battery_style_icon_landscape_ios15">Lanskap iOS 15</string>
+    <string name="status_bar_battery_style_icon_landscape_ios16">Lanskap iOS 16</string>
+    <string name="status_bar_battery_style_icon_landscape_origami">Lanskap Origami</string>
+    <string name="status_bar_battery_style_icon_landscape_miui_pill">Pil MIUI</string>
+    <string name="status_bar_battery_style_oneui7">One UI 7</string>
+    <string name="status_bar_battery_style_heart">Hati</string>
+    <string name="status_bar_battery_style_smiley">Smiley</string>
+    <string name="status_bar_battery_style_faintui">FaintUI</string>
+    <string name="status_bar_battery_style_battery_inverter">Battery Inverter</string>
+    <string name="status_bar_battery_percent_title">Persentase baterai</string>
+    <string name="status_bar_battery_percent_hidden">Tersembunyi</string>
+    <string name="status_bar_battery_percent_text_inside">Di dalam ikon</string>
+    <string name="status_bar_battery_percent_text_next_right">Di samping ikon (kanan)</string>
+    <string name="status_bar_battery_percent_text_next_left">Di samping ikon (kiri)</string>
+    <string name="status_bar_battery_text_charging_title">Persentase baterai saat mengisi daya</string>
+    <string name="status_bar_battery_text_charging_summary">Selalu tampilkan persentase baterai saat mengisi daya</string>
+    <string name="qs_use_status_bar_battery_style">Ikuti gaya bar status</string>
+
+    <!-- Privacy indicators -->
+    <string name="mic_camera_privacy_indicator_title">Indikator privasi mikrofon dan kamera</string>
+    <string name="mic_camera_privacy_indicator_summary">Tampilkan indikator saat aplikasi menggunakan mikrofon atau kamera</string>
+    <string name="location_privacy_indicator_title">Indikator privasi lokasi</string>
+    <string name="location_privacy_indicator_summary">Tampilkan indikator saat aplikasi menggunakan lokasi</string>
+    <string name="projection_privacy_indicator_title">Indikator privasi proyeksi media</string>
+    <string name="projection_privacy_indicator_summary">Tampilkan indikator saat layar perangkat diproyeksikan</string>
+
+    <!-- Heads up & Notifications -->
+    <string name="less_boring_heads_up_title">Heads up lebih ringkas</string>
+    <string name="less_boring_heads_up_summary">Tampilkan heads up hanya untuk panggilan, pesan, alarm, pengingat, dan percakapan prioritas</string>
+    <string name="heads_up_title">Heads up</string>
+    <string name="heads_up_summary">Tampilkan notifikasi terpilih sebagai banner di bagian atas layar</string>
+    <string name="notification_sound_vib_screen_on_title">Notifikasi saat layar menyala</string>
+    <string name="notification_sound_vib_screen_on_summary">Putar suara dan getar untuk notifikasi saat layar menyala</string>
+
+    <!-- Misc & System -->
+    <string name="ignore_window_secure_title">Abaikan flag keamanan jendela</string>
+    <string name="ignore_window_secure_summary">Hapus batasan tangkapan layar dan rekam layar untuk semua aplikasi. Ini bisa berguna dalam beberapa kondisi, namun berisiko terhadap privasi.</string>
+    <string name="system_black_theme_title">Gunakan tema Hitam</string>
+    <string name="system_black_theme_summary">Paksa warna latar belakang hitam pekat</string>
+    <string name="cache_cleaner_title">Pembersih Cache</string>
+    <string name="cache_cleaner_summary">Aktifkan layanan pembersih cache untuk membersihkan cache aplikasi secara otomatis.</string>
+
+    <!-- Buttons -->
+    <string name="volume_rocker_wake_title">Bangunkan dengan tombol volume</string>
+    <string name="volume_rocker_wake_summary">Bangunkan perangkat dengan menekan tombol volume</string>
+
+    <!-- Quick Settings & Status bar items -->
+    <string name="qs_show_data_usage_title">Tampilkan penggunaan data</string>
+    <string name="qs_show_data_usage_summary">Tampilkan penggunaan data seluler/Wi-Fi harian di footer QS</string>
+    <string name="icon_manager_title">Item bar status</string>
+    <string name="icon_manager_summary">Atur visibilitas ikon bar status</string>
+    <string name="show_qs_call_strength_icon_title">Tampilkan ikon kekuatan panggilan</string>
+    <string name="show_qs_call_strength_icon_summary">Tampilkan ikon kekuatan panggilan di panel Pengaturan Cepat bila tersedia</string>
+    <string name="combined_status_bar_signal_icons_title">Ikon sinyal gabungan</string>
+    <string name="combined_status_bar_signal_icons_summary">Tampilkan satu ikon gabungan untuk Wi-Fi dan sinyal seluler.</string>
+    <string name="data_disabled_icon_title">Tampilkan ikon data nonaktif</string>
+    <string name="data_disabled_icon_summary">Tampilkan tanda silang di dekat bar sinyal saat data seluler dimatikan</string>
+    <string name="use_old_mobiletype_title">Ikon tipe jaringan kecil</string>
+    <string name="use_old_mobiletype_summary">Tampilkan ikon tipe seluler di atas indikator sinyal</string>
+
+    <!-- QS Tiles & Layout -->
+    <string name="qs_tile_shape">Bentuk tile QS</string>
+    <string name="qs_tile_round">Bulat</string>
+    <string name="qs_tile_rect">Persegi panjang membulat</string>
+    <string name="qs_tile_mix">Bulat untuk tile aktif dan persegi panjang membulat untuk nonaktif</string>
+    <string name="qs_style_title">Gaya panel QS</string>
+    <string name="qs_style_default">Pil besar</string>
+    <string name="qs_style_round">Lingkaran kecil</string>
+    <string name="qs_tiles_category_title">Pengaturan Tile</string>
+    <string name="qs_columns">Kolom QS di mode potret</string>
+    <string name="qs_columns_landscape">Kolom QS di mode lanskap</string>
+    <string name="qqs_columns">Kolom QQS di mode potret</string>
+    <string name="qqs_columns_landscape">Kolom QQS di mode lanskap</string>
+
+    <!-- Network traffic -->
+    <string name="network_traffic_title">Indikator lalu lintas jaringan</string>
+    <string name="network_traffic_summary">Aktifkan atau nonaktifkan indikator kecepatan jaringan di bar status</string>
+    <string name="network_traffic_state_title">Aktifkan \"Indikator lalu lintas jaringan\"</string>
+    <string name="network_options_title">Opsi</string>
+    <string name="network_traffic_autohide_title">Sembunyikan indikator saat tidak aktif</string>
+    <string name="network_traffic_autohide_summary">Sembunyikan saat kecepatan lalu lintas jaringan di bawah 1 KB/s</string>
+
+    <!-- Status bar lyric -->
+    <string name="status_bar_lyric_title">Lirik di bar status</string>
+    <string name="status_bar_lyric_summary">Tampilkan lirik di bar status (perlu dukungan aplikasi)</string>
+    <string name="status_bar_show_lyric_title">Aktifkan lirik bar status</string>
+    <string name="status_bar_lyric_options_title">Opsi</string>
+    <string name="disguise_props_for_music_app_title">Samarkan perangkat untuk aplikasi musik</string>
+    <string name="disguise_props_for_music_app_summary">Samarkan perangkat pada beberapa aplikasi musik agar mendukung lirik bar status. Setelah mengubah opsi ini, mulai ulang aplikasi agar perubahan berlaku.</string>
+
+    <!-- Weather / OmniJaws -->
+    <string name="qs_weather_settings_title">Pengaturan Cuaca</string>
+    <string name="qs_weather_settings_summary">Atur paket ikon dan layanan cuaca</string>
+    <string name="weather_title">Pengaturan Cuaca</string>
+    <string name="weather_config_title">Layanan cuaca</string>
+    <string name="weather_config_summary">Pengaturan layanan sistem</string>
+    <string name="weather_icon_pack_title">Paket ikon kondisi</string>
+    <string name="weather_icon_pack_note">Catatan\u003a Anda dapat menginstal paket ikon baru dari Play Store dengan mencari \"Chronus icons\"</string>
+    <string name="weather_icon_pack_info_title">Tips\u003a \n\n1. Pengguna dapat menginstal paket ikon baru dari Play Store dengan mencari \"Chronus icons\".\n\n2. Paket ikon kondisi digunakan untuk ikon cuaca di Pengaturan Cepat dan at a glance.\n\n3. Tekan lama tampilan/logo/suhu cuaca di Pengaturan Cepat untuk membuka pengaturan cuaca dengan cepat.</string>
+    <string name="weather_settings_title">Pengaturan cuaca</string>
+    <string name="weather_settings_summary">Atur paket ikon dan layanan cuaca</string>
+    <string name="lockscreen_weather_title">Kondisi cuaca</string>
+    <string name="lockscreen_weather_summary">Tampilkan kondisi cuaca dan suhu saat ini</string>
+    <string name="lockscreen_weather_enabled_info">Memerlukan layanan cuaca yang aktif</string>
+    <string name="lockscreen_weather_location_title">Lokasi cuaca</string>
+    <string name="lockscreen_weather_location_summary">Tampilkan lokasi cuaca saat ini</string>
+    <string name="lockscreen_weather_style_title">Gaya Pixel</string>
+    <string name="lockscreen_weather_style_summary">Tampilkan cuaca sebagai baris terpisah</string>
+
+    <!-- Spoofing & Keybox -->
+    <string name="spoofing_title">Spoofing</string>
+    <string name="spoofing_summary">Atur perangkat spoofing Anda</string>
+    <string name="gms_spoof_title">Aktifkan spoof GMS</string>
+    <string name="gms_spoof_summary">Samarkan perangkat agar lolos Google Play Attestation</string>
+    <string name="entryhooks_title">Aktifkan spoofing Keybox</string>
+    <string name="entryhooks_summary">Samarkan keybox perangkat untuk lolos Play Integrity</string>
+    <string name="toast_spoofing_success">Berhasil mengunduh pif.json. Disamarkan sebagai %1$s untuk Play Integrity.</string>
+    <string name="toast_spoofing_failure">Gagal melakukan spoof properti.</string>
+    <string name="toast_import_success">Berhasil mengimpor pif json.</string>
+    <string name="update_pif_json_title">Perbarui Play Integrity Fix</string>
+    <string name="update_pif_json_summary">Perbarui perangkat spoofing PIF, memerlukan koneksi internet.</string>
+    <string name="show_pif_properties_title">Properti Play Integrity Fix</string>
+    <string name="show_pif_properties_summary">Tampilkan semua properti PIF yang sedang diterapkan</string>
+    <string name="error_loading_properties">Gagal memuat properti PIF</string>
+    <string name="pif_spoofing_title">Pilih file JSON PIF</string>
+    <string name="pif_spoofing_summary">Pilih file JSON PIF untuk spoofing Play Integrity</string>
+    <string name="use_photos_spoof_title">Penyimpanan Google Foto tanpa batas</string>
+    <string name="use_photos_spoof_summary">Samarkan perangkat sebagai Pixel XL khusus untuk aplikasi Google Foto agar mendapatkan pencadangan tanpa batas</string>
+    <string name="use_games_spoof_title">Buka FPS lebih tinggi di game</string>
+    <string name="use_games_spoof_summary">Samarkan perangkat sebagai model lain untuk game tertentu guna membuka FPS lebih tinggi</string>
+    <string name="keybox_data_title">Pilih file XML keybox</string>
+    <string name="keybox_data_summary">Pilih file XML keybox untuk spoof key attestation di seluruh aplikasi. Ketuk tombol hapus untuk menghapus data keybox dan menonaktifkan spoofing</string>
+    <string name="keybox_data_cleared">Data XML dihapus</string>
+    <string name="keybox_invalid_file">File yang dipilih tidak valid</string>
+    <string name="keybox_invalid_xml">XML tidak valid: data wajib tidak lengkap</string>
+    <string name="keybox_file_loaded">File XML dimuat</string>
+    <string name="keybox_file_read_failed">Gagal membaca XML</string>
 
 </resources>

@@ -35,6 +35,11 @@
         <item>@string/status_bar_battery_style_icon_landscape_ios16</item>
         <item>@string/status_bar_battery_style_icon_landscape_origami</item>
         <item>@string/status_bar_battery_style_icon_landscape_miui_pill</item>
+        <item>@string/status_bar_battery_style_oneui7</item>
+        <item>@string/status_bar_battery_style_heart</item>
+        <item>@string/status_bar_battery_style_smiley</item>
+        <item>@string/status_bar_battery_style_faintui</item>
+        <item>@string/status_bar_battery_style_battery_inverter</item>
     </string-array>
 
     <string-array name="status_bar_battery_style_values" translatable="false">
@@ -59,6 +64,11 @@
         <item>18</item>
         <item>19</item>
         <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
     </string-array>
 
     <string-array name="status_bar_battery_percent_entries">
@@ -111,6 +121,11 @@
         <item>@string/status_bar_battery_style_icon_landscape_ios16</item>
         <item>@string/status_bar_battery_style_icon_landscape_origami</item>
         <item>@string/status_bar_battery_style_icon_landscape_miui_pill</item>
+        <item>@string/status_bar_battery_style_oneui7</item>
+        <item>@string/status_bar_battery_style_heart</item>
+        <item>@string/status_bar_battery_style_smiley</item>
+        <item>@string/status_bar_battery_style_faintui</item>
+        <item>@string/status_bar_battery_style_battery_inverter</item>
     </string-array>
     
     <string-array name="qs_battery_style_values" translatable="false">
@@ -136,6 +151,11 @@
         <item>18</item>
         <item>19</item>
         <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
     </string-array>
 
     <!-- Quick Settings brightness slider -->
