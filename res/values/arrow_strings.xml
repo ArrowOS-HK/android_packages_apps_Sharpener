@@ -337,4 +337,8 @@
     <string name="lockscreen_center_clock_date_title">Center clock &amp; date</string>
     <string name="lockscreen_center_clock_date_summary">Center lockscreen clock and date horizontally</string>
 
+    <!-- Sidebar -->
+    <string name="sidebar_title">Sidebar</string>
+    <string name="sidebar_summary">Quickly open apps in a floating window</string>
+
 </resources>

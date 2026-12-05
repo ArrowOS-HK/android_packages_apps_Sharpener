@@ -315,4 +315,8 @@
     <string name="lockscreen_weather_style_title">Gaya Pixel</string>
     <string name="lockscreen_weather_style_summary">Tampilkan cuaca sebagai baris terpisah</string>
 
+    <!-- Sidebar -->
+    <string name="sidebar_title">Bilah Samping</string>
+    <string name="sidebar_summary">Buka aplikasi dengan cepat dalam jendela mengambang</string>
+
 </resources>
