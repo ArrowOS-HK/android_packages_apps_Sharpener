@@ -357,6 +357,16 @@
     <string name="invos_qs_custom_gif_animate_summary">Play GIF animation in Extended QS (off shows static frame)</string>
     <string name="invos_qs_custom_image_alpha_title">Custom image opacity</string>
 
+    <!-- QS Blur & Animations -->
+    <string name="qs_blur_anim_category_title">Blur &amp; Animations</string>
+    <string name="invos_qs_glass_blur_title">Enable QS &amp; shade blur</string>
+    <string name="invos_qs_glass_blur_summary">Use frosted window blur with transparent shade scrim (requires background blur prop)</string>
+    <string name="invos_qs_glass_blur_summary_unsupported">Background blur prop missing (ro.surface_flinger.supports_background_blur=1) — frosted surface only</string>
+    <string name="invos_qs_blur_radius_title">Blur intensity</string>
+    <string name="invos_qs_blur_scrim_alpha_title">Scrim opacity (%)</string>
+    <string name="invos_qs_miui_animation_title">MIUI pulldown animation</string>
+    <string name="invos_qs_miui_animation_summary">Smooth staggered scale and glide when pulling from 1x to 2x Quick Settings</string>
+
     <!-- Lockscreen clock & date center -->
     <string name="lockscreen_center_clock_date_title">Center clock &amp; date</string>
     <string name="lockscreen_center_clock_date_summary">Center lockscreen clock and date horizontally</string>

@@ -73,22 +73,14 @@ public class QuickSettings extends SettingsPreferenceFragment implements OnPrefe
     private static final String KEY_INVQS_SUBTITLE = "invos_qs_custom_subtitle";
     private static final String KEY_INVQS_IMAGE_SELECT = "invos_qs_custom_image_select";
     private static final String KEY_INVQS_IMAGE_CLEAR = "invos_qs_custom_image_clear";
-    private static final String[] qsCustPreferences = { "qs_tile_shape",
-            "qqs_num_columns", "qqs_num_columns_landscape",
-            "qs_num_columns", "qs_num_columns_landscape" };
-
     private Preference mInvQsEnabledPref;
     private EditTextPreference mInvQsUsernamePref;
     private EditTextPreference mInvQsSubtitlePref;
-    private PreferenceCategory mBrightnessCategory;
-    private PreferenceCategory mTileCategory;
-    private boolean mQsStyleRound = true;
 
     @Override
     public void onCreate(Bundle icicle) {
         super.onCreate(icicle);
         addPreferencesFromResource(R.xml.sharpener_quicksettings);
-        PreferenceScreen prefScreen = getPreferenceScreen();
         ContentResolver resolver = getContext().getContentResolver();
 
         mInvQsEnabledPref = findPreference(KEY_INVQS_ENABLED);
@@ -147,52 +139,6 @@ public class QuickSettings extends SettingsPreferenceFragment implements OnPrefe
             });
         }
 
-        mQsStyleRound = Settings.Secure.getIntForUser(resolver,
-                Settings.Secure.QS_STYLE_ROUND, 1, UserHandle.USER_CURRENT) == 1;
-
-        mBrightnessCategory = (PreferenceCategory) prefScreen.findPreference(
-                "quick_settings_brighness_category");
-        mTileCategory = (PreferenceCategory) prefScreen.findPreference(
-                "quick_settings_tile_category");
-
-        boolean invQsEnabled = Settings.System.getIntForUser(resolver,
-                KEY_INVQS_ENABLED, 1, UserHandle.USER_CURRENT) != 0;
-        applyQsDependencyStates(invQsEnabled);
-    }
-
-    /**
-     * The stock brightness slider and tile options have no effect while Extended QS is active,
-     * because the InvQS panel renders its own controls/tiles. Keep them visible but greyed out
-     * so the page still reflects what is available when Extended QS is disabled again.
-     */
-    private void applyQsDependencyStates(boolean invQsEnabled) {
-        setCategoryEnabled(mBrightnessCategory, !invQsEnabled);
-        if (mTileCategory == null) {
-            return;
-        }
-        if (invQsEnabled) {
-            setCategoryEnabled(mTileCategory, false);
-            return;
-        }
-        setCategoryEnabled(mTileCategory, true);
-        if (!mQsStyleRound) {
-            for (String key : qsCustPreferences) {
-                Preference preference = mTileCategory.findPreference(key);
-                if (preference != null) {
-                    preference.setEnabled(false);
-                }
-            }
-        }
-    }
-
-    private void setCategoryEnabled(PreferenceCategory category, boolean enabled) {
-        if (category == null) {
-            return;
-        }
-        category.setEnabled(enabled);
-        for (int i = 0; i < category.getPreferenceCount(); i++) {
-            category.getPreference(i).setEnabled(enabled);
-        }
     }
 
     @Override
@@ -293,7 +239,6 @@ public class QuickSettings extends SettingsPreferenceFragment implements OnPrefe
         ContentResolver resolver = mContext.getContentResolver();
         
         if (preference == mInvQsEnabledPref) {
-            applyQsDependencyStates(newValue instanceof Boolean && (Boolean) newValue);
             SystemRestartUtils.showSystemUIRestartDialog(getActivity());
             return true;
         }

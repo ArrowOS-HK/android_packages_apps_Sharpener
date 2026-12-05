@@ -167,6 +167,16 @@
     <string name="invos_qs_custom_gif_animate_summary">Putar animasi GIF di QS Extended (nonaktif hanya menampilkan bingkai statis)</string>
     <string name="invos_qs_custom_image_alpha_title">Opasitas gambar kustom</string>
 
+    <!-- QS Blur & Animations -->
+    <string name="qs_blur_anim_category_title">Blur &amp; Animasi</string>
+    <string name="invos_qs_glass_blur_title">Aktifkan blur QS &amp; shade</string>
+    <string name="invos_qs_glass_blur_summary">Gunakan window blur frosted dengan scrim transparan (membutuhkan prop background blur)</string>
+    <string name="invos_qs_glass_blur_summary_unsupported">Prop blur belum aktif (ro.surface_flinger.supports_background_blur=1) — hanya efek kaca frosted</string>
+    <string name="invos_qs_blur_radius_title">Intensitas blur</string>
+    <string name="invos_qs_blur_scrim_alpha_title">Opasitas scrim (%)</string>
+    <string name="invos_qs_miui_animation_title">Animasi tarik panel ala MIUI</string>
+    <string name="invos_qs_miui_animation_summary">Transisi halus dengan efek skala dan geser bertahap saat menarik dari 1x ke 2x QS</string>
+
     <!-- Lockscreen clock & date center -->
     <string name="lockscreen_center_clock_date_title">Jam &amp; tanggal di tengah</string>
     <string name="lockscreen_center_clock_date_summary">Posisikan jam dan tanggal lockscreen di tengah</string>
