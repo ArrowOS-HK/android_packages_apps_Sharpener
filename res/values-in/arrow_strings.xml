@@ -185,10 +185,6 @@
     <string name="lockscreen_center_clock_date_title">Jam &amp; tanggal di tengah</string>
     <string name="lockscreen_center_clock_date_summary">Posisikan jam dan tanggal lockscreen di tengah</string>
 
-    <!-- Categories: Spoofing -->
-    <string name="sharpener_spoofing_title">Spoofing</string>
-    <string name="sharpener_spoofing_summary">Menyamarkan perangkat untuk membuka fitur aplikasi</string>
-
     <!-- Battery customizations -->
     <string name="status_bar_battery_category_title">Kustomisasi baterai</string>
     <string name="status_bar_battery_style_title">Gaya baterai</string>
@@ -318,34 +314,5 @@
     <string name="lockscreen_weather_location_summary">Tampilkan lokasi cuaca saat ini</string>
     <string name="lockscreen_weather_style_title">Gaya Pixel</string>
     <string name="lockscreen_weather_style_summary">Tampilkan cuaca sebagai baris terpisah</string>
-
-    <!-- Spoofing & Keybox -->
-    <string name="spoofing_title">Spoofing</string>
-    <string name="spoofing_summary">Atur perangkat spoofing Anda</string>
-    <string name="gms_spoof_title">Aktifkan spoof GMS</string>
-    <string name="gms_spoof_summary">Samarkan perangkat agar lolos Google Play Attestation</string>
-    <string name="entryhooks_title">Aktifkan spoofing Keybox</string>
-    <string name="entryhooks_summary">Samarkan keybox perangkat untuk lolos Play Integrity</string>
-    <string name="toast_spoofing_success">Berhasil mengunduh pif.json. Disamarkan sebagai %1$s untuk Play Integrity.</string>
-    <string name="toast_spoofing_failure">Gagal melakukan spoof properti.</string>
-    <string name="toast_import_success">Berhasil mengimpor pif json.</string>
-    <string name="update_pif_json_title">Perbarui Play Integrity Fix</string>
-    <string name="update_pif_json_summary">Perbarui perangkat spoofing PIF, memerlukan koneksi internet.</string>
-    <string name="show_pif_properties_title">Properti Play Integrity Fix</string>
-    <string name="show_pif_properties_summary">Tampilkan semua properti PIF yang sedang diterapkan</string>
-    <string name="error_loading_properties">Gagal memuat properti PIF</string>
-    <string name="pif_spoofing_title">Pilih file JSON PIF</string>
-    <string name="pif_spoofing_summary">Pilih file JSON PIF untuk spoofing Play Integrity</string>
-    <string name="use_photos_spoof_title">Penyimpanan Google Foto tanpa batas</string>
-    <string name="use_photos_spoof_summary">Samarkan perangkat sebagai Pixel XL khusus untuk aplikasi Google Foto agar mendapatkan pencadangan tanpa batas</string>
-    <string name="use_games_spoof_title">Buka FPS lebih tinggi di game</string>
-    <string name="use_games_spoof_summary">Samarkan perangkat sebagai model lain untuk game tertentu guna membuka FPS lebih tinggi</string>
-    <string name="keybox_data_title">Pilih file XML keybox</string>
-    <string name="keybox_data_summary">Pilih file XML keybox untuk spoof key attestation di seluruh aplikasi. Ketuk tombol hapus untuk menghapus data keybox dan menonaktifkan spoofing</string>
-    <string name="keybox_data_cleared">Data XML dihapus</string>
-    <string name="keybox_invalid_file">File yang dipilih tidak valid</string>
-    <string name="keybox_invalid_xml">XML tidak valid: data wajib tidak lengkap</string>
-    <string name="keybox_file_loaded">File XML dimuat</string>
-    <string name="keybox_file_read_failed">Gagal membaca XML</string>
 
 </resources>
