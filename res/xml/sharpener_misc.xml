@@ -18,6 +18,18 @@
     android:title="@string/sharpener_misc_title"
     xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
 
+    <!-- Sidebar -->
+    <Preference
+        android:key="sidebar"
+        android:icon="@drawable/ic_floating"
+        android:title="@string/sidebar_title"
+        android:summary="@string/sidebar_summary">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.libremobileos.sidebar"
+            android:targetClass="com.libremobileos.sidebar.ui.sidebar.SidebarSettingsActivity" />
+    </Preference>
+
     <Preference
         android:key="omnijaws_settings"
         android:title="@string/qs_weather_settings_title"

@@ -121,4 +121,8 @@
     <string name="qs_widgets_enabled_title">Widget QuickSettings</string>
     <string name="qs_widgets_enabled_summary">Tampilkan widget quicksettings untuk akses cepat</string>
 
+    <!-- Sidebar -->
+    <string name="sidebar_title">Bilah Samping</string>
+    <string name="sidebar_summary">Buka aplikasi dengan cepat dalam jendela mengambang</string>
+
 </resources>
