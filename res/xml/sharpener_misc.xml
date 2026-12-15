@@ -18,6 +18,13 @@
     android:title="@string/sharpener_misc_title"
     xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
 
+    <!-- Spoofing & utilities -->
+    <Preference
+        android:key="spoofing_settings"
+        android:title="@string/spoof_settings_title"
+        android:summary="@string/spoofing_category_summary"
+        android:fragment="com.arrow.support.fragments.spoofing.SpoofSettings" />
+
     <!-- Sidebar -->
     <Preference
         android:key="sidebar"
@@ -52,6 +59,6 @@
         android:key="cache_cleaner_enabled"
         android:title="@string/cache_cleaner_title"
         android:summary="@string/cache_cleaner_summary"
-        android:defaultValue="false" />      
+        android:defaultValue="false" />
 
 </PreferenceScreen>
