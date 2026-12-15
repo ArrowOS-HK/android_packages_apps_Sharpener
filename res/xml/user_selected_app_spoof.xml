@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 kenway214
+     SPDX-License-Identifier: Apache-2.0 -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/user_selectable_app_spoofing_title">
+
+    <androidx.preference.SwitchPreference
+        android:key="user_spoof_enabled"
+        android:title="@string/app_spoofing_header_title"
+        android:summary="@string/app_spoofing_configured_count"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <Preference
+        android:key="user_spoof_add_apps"
+        android:title="@string/app_spoofing_add_apps"
+        android:summary="@string/user_selectable_app_spoofing_summary" />
+
+    <Preference
+        android:key="user_spoof_custom_profiles"
+        android:title="@string/custom_spoof_profiles_title" />
+
+    <Preference
+        android:key="user_spoof_clear_all"
+        android:title="@string/app_spoofing_clear_all" />
+
+    <PreferenceCategory
+        android:key="user_spoof_configured_category"
+        android:title="@string/app_spoofing_configured_apps" />
+
+</PreferenceScreen>

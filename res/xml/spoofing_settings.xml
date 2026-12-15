@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Neoteric OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="spoofing_settings"
+    android:title="@string/spoof_settings_title">
+
+    <!-- Integrity & Attestation Category -->
+    <PreferenceCategory
+        android:key="system_spoof_category"
+        android:title="@string/system_spoof_category_title">
+
+        <!-- Play Integrity Fix -->
+        <Preference
+            android:key="play_integrity_fix"
+            android:title="@string/play_integrity_fix_title"
+            android:summary="@string/play_integrity_fix_summary"
+            android:fragment="com.arrow.support.fragments.spoofing.PlayIntegrityFix" />
+
+        <!-- Tricky Store -->
+        <Preference
+            android:key="tricky_store"
+            android:title="@string/tricky_store_title"
+            android:summary="@string/tricky_store_summary"
+            android:fragment="com.arrow.support.fragments.spoofing.TrickyStore" />
+
+        <!-- Game spoofing -->
+        <Preference
+            android:key="game_spoofing"
+            android:title="@string/game_spoofing_title"
+            android:summary="@string/game_spoofing_summary"
+            android:fragment="com.arrow.support.fragments.spoofing.GameSpoofing" />
+    </PreferenceCategory>
+
+    <!-- Hardware & App Spoofing Category -->
+    <PreferenceCategory
+        android:key="hardware_spoof_category"
+        android:title="@string/hardware_spoof_category_title">
+
+        <!-- Advanced CPU / GPU spoofing -->
+        <Preference
+            android:key="advanced_app_spoof"
+            android:title="@string/advanced_app_spoof_title"
+            android:summary="@string/advanced_app_spoof_summary"
+            android:fragment="com.arrow.support.fragments.spoofing.AdvancedAppSpoofSettings" />
+
+        <!-- Per-App Device Spoofing -->
+        <Preference
+            android:key="user_selectable_app_spoofing"
+            android:title="@string/user_selectable_app_spoofing_title"
+            android:summary="@string/user_selectable_app_spoofing_summary"
+            android:fragment="com.arrow.support.fragments.spoofing.UserSelectedAppSpoofSettings" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

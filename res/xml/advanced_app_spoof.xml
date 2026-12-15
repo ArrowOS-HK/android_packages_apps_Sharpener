@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 kenway214
+     SPDX-License-Identifier: Apache-2.0 -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/advanced_app_spoof_title">
+
+    <androidx.preference.SwitchPreference
+        android:key="advanced_spoof_enabled"
+        android:title="@string/advanced_app_spoof_title"
+        android:summary="@string/advanced_spoof_disabled"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <Preference
+        android:key="advanced_spoof_add"
+        android:title="@string/advanced_spoof_add_app"
+        android:summary="@string/advanced_app_spoof_summary" />
+
+    <Preference
+        android:key="advanced_spoof_clear"
+        android:title="@string/advanced_spoof_clear_all" />
+
+    <PreferenceCategory
+        android:key="advanced_spoof_rules_category"
+        android:title="@string/advanced_spoof_configured_apps" />
+
+</PreferenceScreen>
