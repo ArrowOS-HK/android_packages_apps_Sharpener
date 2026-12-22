@@ -141,7 +141,9 @@ public class FontsPicker extends SettingsPreferenceFragment {
                 .findFirst()
                 .orElse("android");
 
-            holder.title.setText("android".equals(pkg) ? "Default" : label);
+            holder.title.setText("android".equals(pkg)
+                    ? holder.itemView.getContext().getString(R.string.sharpener_default)
+                    : label);
             holder.title.setTextSize(20);
             holder.title.setTypeface(getTypeface(holder.title.getContext(), pkg));
             holder.name.setVisibility(View.GONE);

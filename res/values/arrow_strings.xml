@@ -44,11 +44,11 @@
     <string name="rom_info_title">Information about ArrowOS</string>
     <string name="about_website_title">Website</string>
     <string name="about_website_summary">Feel free to drop by ArrowOS website</string>
-    <string name="about_github_title" translatable="false">ArrowOS GitHub</string>
+    <string name="about_github_title">ArrowOS GitHub</string>
     <string name="about_github_summary">Check out original ArrowOS GitHub</string>
-    <string name="about_fork_github_title" translatable="false">ArrowOS-Fork GitHub</string>
+    <string name="about_fork_github_title">ArrowOS-Fork GitHub</string>
     <string name="about_fork_github_summary">Check out for ArrowOS-Fork GitHub</string>
-    <string name="about_source_manager_title" translatable="false">Source Manager</string>
+    <string name="about_source_manager_title">Source Manager</string>
     <string name="about_source_manager_summary" translatable="false">Hirokixd</string>
 
     <!-- General strings -->
@@ -341,4 +341,12 @@
     <string name="sidebar_title">Sidebar</string>
     <string name="sidebar_summary">Quickly open apps in a floating window</string>
 
+    <string name="sharpener_default">Default</string>
+    <string name="sharpener_flashlight">Flashlight</string>
+    <string name="sharpener_hotspot">Hotspot</string>
+    <string name="sharpener_image_cleared">Custom image cleared</string>
+    <string name="sharpener_image_applied">Custom image applied</string>
+    <string name="sharpener_image_failed">Failed to apply custom image</string>
+    <string name="sharpener_image_load_failed">Failed to load selected image</string>
+    <string name="sharpener_personalize">Personalize in Sharpener</string>
 </resources>

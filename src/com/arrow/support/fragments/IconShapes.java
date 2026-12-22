@@ -145,7 +145,9 @@ public class IconShapes extends SettingsPreferenceFragment {
                 .findFirst()
                 .orElse("android");
 
-            holder.name.setText("android".equals(pkg) ? "Default" : getLabel(holder.name.getContext(), pkg));
+            holder.name.setText("android".equals(pkg)
+                    ? holder.itemView.getContext().getString(R.string.sharpener_default)
+                    : getLabel(holder.name.getContext(), pkg));
 
             final boolean isDefault = "android".equals(currentPackageName) && "android".equals(pkg);
             final int color = ColorUtils.setAlphaComponent(

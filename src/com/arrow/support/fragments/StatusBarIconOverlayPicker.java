@@ -210,7 +210,7 @@ public abstract class StatusBarIconOverlayPicker extends SettingsPreferenceFragm
 
     private String getLabel(Context context, String pkg) {
         if ("android".equals(pkg)) {
-            return "Default";
+            return context.getString(R.string.sharpener_default);
         }
         final PackageManager pm = context.getPackageManager();
         try {
