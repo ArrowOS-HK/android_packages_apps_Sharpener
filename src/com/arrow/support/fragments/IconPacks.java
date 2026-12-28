@@ -151,7 +151,9 @@ public class IconPacks extends SettingsPreferenceFragment {
                 .findFirst()
                 .orElse("android");
 
-            holder.name.setText("android".equals(iconPkg) ? "Default" : getLabel(holder.name.getContext(), iconPkg));
+            holder.name.setText("android".equals(iconPkg)
+                    ? holder.itemView.getContext().getString(R.string.sharpener_default)
+                    : getLabel(holder.name.getContext(), iconPkg));
 
             if (currentPackageName.equals(iconPkg)) {
                 mAppliedPkg = iconPkg;

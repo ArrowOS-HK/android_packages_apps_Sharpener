@@ -366,7 +366,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8.0dip"
                         android:singleLine="true"
-                        android:text="Flashlight"
+                        android:text="@string/sharpener_flashlight"
                         android:textColor="?android:colorAccent" />
                 </LinearLayout>
 
@@ -391,7 +391,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8.0dip"
                         android:singleLine="true"
-                        android:text="Hotspot"
+                        android:text="@string/sharpener_hotspot"
                         android:textColor="?android:colorPrimary"
                         android:textStyle="bold" />
                 </LinearLayout>

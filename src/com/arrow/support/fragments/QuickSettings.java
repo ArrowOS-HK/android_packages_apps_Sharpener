@@ -103,7 +103,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements OnPrefe
                     resolver, KEY_INVQS_SUBTITLE, UserHandle.USER_CURRENT);
             mInvQsSubtitlePref.setText(curSub);
             mInvQsSubtitlePref.setSummary(
-                    TextUtils.isEmpty(curSub) ? "Extended QS" : curSub);
+                    TextUtils.isEmpty(curSub) ? getString(R.string.qs_invqs_category_title) : curSub);
             mInvQsSubtitlePref.setOnPreferenceChangeListener(this);
         }
 
@@ -133,7 +133,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements OnPrefe
                 Settings.System.putStringForUser(
                         resolver, "invos_qs_custom_image", "", UserHandle.USER_CURRENT);
                 if (ctx != null) {
-                    Toast.makeText(ctx, "Custom image cleared", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(ctx, R.string.sharpener_image_cleared, Toast.LENGTH_SHORT).show();
                 }
                 return true;
             });
@@ -154,13 +154,13 @@ public class QuickSettings extends SettingsPreferenceFragment implements OnPrefe
                     try {
                         Settings.System.putStringForUser(ctx.getContentResolver(),
                                 "invos_qs_custom_image", contentUri, UserHandle.USER_CURRENT);
-                        Toast.makeText(ctx, "Custom image applied", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(ctx, R.string.sharpener_image_applied, Toast.LENGTH_SHORT).show();
                     } catch (Throwable t) {
                         Log.e("QuickSettings", "Failed saving custom image URI", t);
-                        Toast.makeText(ctx, "Failed to apply custom image", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(ctx, R.string.sharpener_image_failed, Toast.LENGTH_SHORT).show();
                     }
                 } else {
-                    Toast.makeText(ctx, "Failed to load selected image", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(ctx, R.string.sharpener_image_load_failed, Toast.LENGTH_SHORT).show();
                 }
             }
         }
@@ -254,7 +254,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements OnPrefe
             Settings.System.putStringForUser(
                     resolver, KEY_INVQS_SUBTITLE, value, UserHandle.USER_CURRENT);
             mInvQsSubtitlePref.setSummary(
-                    TextUtils.isEmpty(value) ? "Personalize in Sharpener" : value);
+                    TextUtils.isEmpty(value) ? getString(R.string.sharpener_personalize) : value);
             return true;
         }
         return false;
